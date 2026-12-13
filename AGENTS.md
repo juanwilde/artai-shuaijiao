@@ -19,7 +19,7 @@ Static single-page app: `counter.html` (all markup and modals), `counter.css` (a
 - There is a single reset (save to history + reset counter). Don't reintroduce timer-only or hard-reset buttons unless asked.
 - Export is .xlsx, not CSV, written without libraries (no SheetJS).
 - Don't bump `APP_VERSION` by hand (see Distribution).
-- Git identity for this repo is the personal account (`juanwilde`, personal email, SSH host alias `github-personal`), never the work account.
+- Git identity for this repo is the personal account (`juanwilde`, personal email, SSH key `~/.ssh/personal` on `github.com`; the alias `github-personal` only exists on the work Mac), never the work account.
 
 ## Domain rules
 
